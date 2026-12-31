@@ -1,0 +1,25 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+# Generated model assets
+/checkpoints/
+/gpt2/
+*.pth
+*.pt
+*.ckpt*
+*.safetensors
+*.pkl
+*.tmp
+*-split-cache.json
+*_split_cache.json
+# Local configuration and IDE
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

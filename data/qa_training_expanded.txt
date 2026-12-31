@@ -1,0 +1,584 @@
+Question: Why is the sky blue?
+Answer: The sky appears blue because molecules in Earth's atmosphere scatter shorter blue wavelengths of sunlight more than longer red wavelengths.
+
+Question: Why do we have seasons?
+Answer: Earth has seasons because its axis is tilted. As Earth orbits the Sun, different parts of the planet receive more direct sunlight at different times of year.
+
+Question: What is photosynthesis?
+Answer: Photosynthesis is the process plants use to turn sunlight, water, and carbon dioxide into sugar and oxygen.
+
+Question: What causes day and night?
+Answer: Day and night happen because Earth rotates on its axis. The side facing the Sun has day, and the side facing away has night.
+
+Question: Why does the Moon appear to change shape?
+Answer: The Moon appears to change shape because we see different portions of its sunlit half as it orbits Earth.
+
+Question: What is gravity?
+Answer: Gravity is the force of attraction between objects with mass. It pulls objects toward Earth and keeps planets in orbit around the Sun.
+
+Question: Why do objects fall to the ground?
+Answer: Objects fall to the ground because Earth's gravity pulls them toward the center of the planet.
+
+Question: What is an atom?
+Answer: An atom is a tiny unit of matter made of protons, neutrons, and electrons.
+
+Question: What is a molecule?
+Answer: A molecule is a group of atoms bonded together. For example, a water molecule has two hydrogen atoms and one oxygen atom.
+
+Question: What is water made of?
+Answer: Water is made of molecules containing two hydrogen atoms and one oxygen atom. Its chemical formula is H2O.
+
+Question: Why does ice float on water?
+Answer: Ice floats because it is less dense than liquid water. When water freezes, its molecules form a structure that takes up more space.
+
+Question: What causes rain?
+Answer: Rain forms when water vapor in the air cools, condenses into droplets, and the droplets become heavy enough to fall from clouds.
+
+Question: What is evaporation?
+Answer: Evaporation is the process in which liquid water changes into water vapor because of heat or moving air.
+
+Question: What is condensation?
+Answer: Condensation is the process in which water vapor cools and changes back into liquid droplets.
+
+Question: What is the water cycle?
+Answer: The water cycle is the movement of water through evaporation, condensation, precipitation, and collection on Earth.
+
+Question: Why is the ocean salty?
+Answer: The ocean is salty because water dissolves minerals from rocks and carries salts into rivers and oceans over long periods of time.
+
+Question: What causes wind?
+Answer: Wind is caused by differences in air pressure. Air moves from areas of higher pressure to areas of lower pressure.
+
+Question: What is air made of?
+Answer: Air is mostly nitrogen and oxygen, with smaller amounts of argon, carbon dioxide, water vapor, and other gases.
+
+Question: Why do we breathe oxygen?
+Answer: We breathe oxygen because our cells use it to release energy from food through cellular respiration.
+
+Question: What is carbon dioxide?
+Answer: Carbon dioxide is a gas made of carbon and oxygen. Animals breathe it out, and plants use it during photosynthesis.
+
+Question: What is a fossil?
+Answer: A fossil is the preserved remains or traces of a living thing from the past.
+
+Question: How are fossils formed?
+Answer: Fossils often form when a dead organism is buried by sediment and minerals slowly replace or preserve its remains.
+
+Question: What is evolution?
+Answer: Evolution is the change in inherited traits of living things over many generations.
+
+Question: What is natural selection?
+Answer: Natural selection is a process in which organisms with helpful traits are more likely to survive and pass those traits to offspring.
+
+Question: What is DNA?
+Answer: DNA is a molecule that carries genetic instructions used by living things to grow, function, and reproduce.
+
+Question: What is a gene?
+Answer: A gene is a section of DNA that contains instructions for a specific trait or function.
+
+Question: What is a cell?
+Answer: A cell is the basic unit of life. Living things are made of one or more cells.
+
+Question: What is the nucleus of a cell?
+Answer: The nucleus is the part of many cells that contains DNA and controls many cell activities.
+
+Question: What do mitochondria do?
+Answer: Mitochondria help cells release energy from food. They are often called the powerhouses of the cell.
+
+Question: What is bacteria?
+Answer: Bacteria are tiny single-celled organisms. Some bacteria are harmful, but many are helpful or harmless.
+
+Question: What is a virus?
+Answer: A virus is a tiny infectious particle that must enter a living cell to reproduce.
+
+Question: Why do we wash our hands?
+Answer: We wash our hands to remove germs, dirt, and chemicals that could make us or other people sick.
+
+Question: What is an ecosystem?
+Answer: An ecosystem is a community of living things interacting with each other and with their environment.
+
+Question: What is a food chain?
+Answer: A food chain shows how energy passes from one living thing to another as organisms eat and are eaten.
+
+Question: What is a producer in an ecosystem?
+Answer: A producer is an organism, such as a plant or algae, that makes its own food using sunlight or chemicals.
+
+Question: What is a consumer in an ecosystem?
+Answer: A consumer is an organism that gets energy by eating plants, animals, or other organisms.
+
+Question: What is a decomposer?
+Answer: A decomposer is an organism that breaks down dead matter and returns nutrients to the environment.
+
+Question: Why are bees important?
+Answer: Bees are important because they pollinate many plants, helping those plants produce fruits, seeds, and new plants.
+
+Question: What is pollination?
+Answer: Pollination is the transfer of pollen from one part of a flower to another, allowing the plant to make seeds.
+
+Question: Why do leaves change color in autumn?
+Answer: Leaves change color in autumn because trees stop producing as much chlorophyll, revealing yellow, orange, and red pigments.
+
+Question: What is energy?
+Answer: Energy is the ability to do work or cause change. It can appear as motion, heat, light, sound, or stored chemical energy.
+
+Question: What is kinetic energy?
+Answer: Kinetic energy is the energy an object has because it is moving.
+
+Question: What is potential energy?
+Answer: Potential energy is stored energy that depends on an object's position, shape, or condition.
+
+Question: What is heat?
+Answer: Heat is energy that moves from a warmer object to a cooler object.
+
+Question: What is temperature?
+Answer: Temperature is a measure of how hot or cold something is, based on the average motion of its particles.
+
+Question: Why does metal feel colder than wood?
+Answer: Metal feels colder than wood because metal transfers heat away from your hand faster than wood does.
+
+Question: What is friction?
+Answer: Friction is a force that resists motion when two surfaces rub against each other.
+
+Question: Why do brakes slow down a bike?
+Answer: Brakes slow down a bike by using friction to convert some of the bike's motion energy into heat.
+
+Question: What is inertia?
+Answer: Inertia is the tendency of an object to keep doing what it is already doing, whether staying still or moving.
+
+Question: What is force?
+Answer: A force is a push or pull that can change an object's motion or shape.
+
+Question: What is acceleration?
+Answer: Acceleration is a change in velocity. An object accelerates when it speeds up, slows down, or changes direction.
+
+Question: What is velocity?
+Answer: Velocity is speed in a specific direction.
+
+Question: What is speed?
+Answer: Speed is how fast something moves, measured as distance traveled per unit of time.
+
+Question: What is mass?
+Answer: Mass is the amount of matter in an object.
+
+Question: What is weight?
+Answer: Weight is the force of gravity on an object. It depends on both mass and gravity.
+
+Question: What is density?
+Answer: Density is how much mass is packed into a given volume.
+
+Question: Why does a boat float?
+Answer: A boat floats because it displaces enough water to create an upward buoyant force that supports its weight.
+
+Question: What is buoyancy?
+Answer: Buoyancy is the upward force a fluid exerts on an object placed in it.
+
+Question: What is sound?
+Answer: Sound is a vibration that travels through matter, such as air, water, or solids.
+
+Question: Why can we hear sounds?
+Answer: We hear sounds because vibrations travel through the air into our ears, where they are converted into signals for the brain.
+
+Question: What is light?
+Answer: Light is a form of electromagnetic radiation that can be detected by the human eye.
+
+Question: Why do we see colors?
+Answer: We see colors because objects reflect some wavelengths of light and absorb others, and our eyes detect the reflected wavelengths.
+
+Question: Why is grass green?
+Answer: Grass looks green because chlorophyll absorbs mostly red and blue light and reflects green light.
+
+Question: What is reflection?
+Answer: Reflection happens when light bounces off a surface.
+
+Question: What is refraction?
+Answer: Refraction happens when light bends as it passes from one material into another.
+
+Question: Why does a straw look bent in water?
+Answer: A straw looks bent in water because light changes direction when it moves between air and water.
+
+Question: What is electricity?
+Answer: Electricity is the movement or presence of electric charge.
+
+Question: What is an electric current?
+Answer: An electric current is the flow of electric charge through a material.
+
+Question: What is a circuit?
+Answer: A circuit is a complete path that allows electric current to flow.
+
+Question: Why does a light bulb turn on?
+Answer: A light bulb turns on when electric current flows through it and energy is converted into light and heat.
+
+Question: What is a magnet?
+Answer: A magnet is an object that produces a magnetic field and can attract certain metals such as iron.
+
+Question: What is the solar system?
+Answer: The solar system is the Sun and the objects that orbit it, including planets, moons, asteroids, and comets.
+
+Question: What is a planet?
+Answer: A planet is a large object that orbits a star, is nearly round, and has cleared much of its orbital path.
+
+Question: What is a star?
+Answer: A star is a huge ball of hot gas that produces light and heat through nuclear fusion.
+
+Question: What is the Sun?
+Answer: The Sun is the star at the center of our solar system. It provides most of the energy that supports life on Earth.
+
+Question: Why does the Sun shine?
+Answer: The Sun shines because nuclear fusion in its core converts hydrogen into helium and releases energy.
+
+Question: What is a galaxy?
+Answer: A galaxy is a huge collection of stars, gas, dust, and dark matter held together by gravity.
+
+Question: What is the Milky Way?
+Answer: The Milky Way is the galaxy that contains our solar system.
+
+Question: What is a black hole?
+Answer: A black hole is a region of space where gravity is so strong that nothing, not even light, can escape from inside its event horizon.
+
+Question: What is an orbit?
+Answer: An orbit is the curved path one object follows around another object because of gravity.
+
+Question: Why do planets orbit the Sun?
+Answer: Planets orbit the Sun because gravity pulls them inward while their forward motion keeps them moving around the Sun.
+
+Question: What causes tides?
+Answer: Tides are mostly caused by the Moon's gravity pulling on Earth's oceans, with the Sun also having an effect.
+
+Question: What is an eclipse?
+Answer: An eclipse happens when one object in space moves into the shadow of another object or blocks it from view.
+
+Question: What is a solar eclipse?
+Answer: A solar eclipse happens when the Moon passes between Earth and the Sun and blocks part or all of the Sun from view.
+
+Question: What is a lunar eclipse?
+Answer: A lunar eclipse happens when Earth passes between the Sun and the Moon, causing Earth's shadow to fall on the Moon.
+
+Question: What is a map?
+Answer: A map is a drawing or model that represents places and features on Earth's surface.
+
+Question: What is a continent?
+Answer: A continent is one of Earth's large landmasses, such as Africa, Asia, Europe, North America, South America, Australia, or Antarctica.
+
+Question: What is an island?
+Answer: An island is a piece of land surrounded by water.
+
+Question: What is a volcano?
+Answer: A volcano is an opening in Earth's crust where molten rock, ash, and gases can escape.
+
+Question: What causes earthquakes?
+Answer: Earthquakes happen when rocks in Earth's crust suddenly slip along faults and release energy.
+
+Question: What are tectonic plates?
+Answer: Tectonic plates are large pieces of Earth's outer layer that move slowly over the softer mantle below.
+
+Question: What is a mountain?
+Answer: A mountain is a large natural rise of Earth's surface, usually with steep sides and a high peak.
+
+Question: What causes erosion?
+Answer: Erosion is caused by wind, water, ice, or gravity moving rock and soil from one place to another.
+
+Question: What is weathering?
+Answer: Weathering is the breaking down of rocks and minerals by water, wind, temperature changes, chemicals, or living things.
+
+Question: What is climate?
+Answer: Climate is the usual pattern of weather in a place over a long period of time.
+
+Question: What is weather?
+Answer: Weather is the condition of the atmosphere at a particular time and place, including temperature, wind, clouds, and precipitation.
+
+Question: What is a cloud?
+Answer: A cloud is a visible collection of tiny water droplets or ice crystals floating in the atmosphere.
+
+Question: What causes lightning?
+Answer: Lightning is caused by a buildup of electrical charge in clouds or between clouds and the ground.
+
+Question: What causes thunder?
+Answer: Thunder is the sound made when lightning rapidly heats the air and causes it to expand.
+
+Question: What is a hurricane?
+Answer: A hurricane is a powerful rotating storm that forms over warm ocean water and has strong winds and heavy rain.
+
+Question: What is a tornado?
+Answer: A tornado is a violently rotating column of air that extends from a thunderstorm to the ground.
+
+Question: What is math?
+Answer: Math is the study of numbers, patterns, shapes, quantities, and logical relationships.
+
+Question: What is addition?
+Answer: Addition is the process of combining numbers to find a total.
+
+Question: What is subtraction?
+Answer: Subtraction is the process of taking one number away from another.
+
+Question: What is multiplication?
+Answer: Multiplication is repeated addition or a way to find the total number of equal groups.
+
+Question: What is division?
+Answer: Division is the process of splitting a number into equal parts or groups.
+
+Question: What is a fraction?
+Answer: A fraction represents part of a whole or part of a group.
+
+Question: What is a decimal?
+Answer: A decimal is a number written using a decimal point to show whole-number and fractional parts.
+
+Question: What is a percentage?
+Answer: A percentage is a number out of one hundred.
+
+Question: What is an equation?
+Answer: An equation is a mathematical statement that shows two expressions are equal.
+
+Question: What is a variable?
+Answer: A variable is a symbol, often a letter, that represents an unknown or changing value.
+
+Question: What is an algorithm?
+Answer: An algorithm is a step-by-step method for solving a problem or completing a task.
+
+Question: What is a computer?
+Answer: A computer is a machine that follows instructions to process, store, and display information.
+
+Question: What is software?
+Answer: Software is a set of instructions or programs that tell a computer what to do.
+
+Question: What is hardware?
+Answer: Hardware is the physical parts of a computer, such as the processor, memory, keyboard, and screen.
+
+Question: What is the internet?
+Answer: The internet is a global network of connected computers that can share information with each other.
+
+Question: What is a website?
+Answer: A website is a collection of web pages that can be viewed through the internet using a browser.
+
+Question: What is data?
+Answer: Data is information that can be stored, processed, or analyzed.
+
+Question: What is a file?
+Answer: A file is a named collection of data stored on a computer or other device.
+
+Question: What is memory in a computer?
+Answer: Computer memory stores data and instructions that the computer is using or may need to use.
+
+Question: What is a CPU?
+Answer: A CPU, or central processing unit, is the part of a computer that carries out instructions and performs calculations.
+
+Question: What is programming?
+Answer: Programming is the process of writing instructions that a computer can follow.
+
+Question: What is a programming language?
+Answer: A programming language is a formal language used to write instructions for computers.
+
+Question: What is Python?
+Answer: Python is a popular programming language known for readable syntax and broad use in data, automation, web development, and education.
+
+Question: What is a function in programming?
+Answer: A function is a reusable block of code that performs a specific task.
+
+Question: What is a loop in programming?
+Answer: A loop is a programming structure that repeats a set of instructions.
+
+Question: What is a condition in programming?
+Answer: A condition is a true-or-false test that lets a program choose what to do next.
+
+Question: What is a list in programming?
+Answer: A list is a collection of items stored in a specific order.
+
+Question: What is debugging?
+Answer: Debugging is the process of finding and fixing errors in code.
+
+Question: What is a model in machine learning?
+Answer: A model is a system that has learned patterns from data and uses those patterns to make predictions or generate outputs.
+
+Question: What is training in machine learning?
+Answer: Training is the process of adjusting a model's parameters so it performs better on examples from data.
+
+Question: What is a dataset?
+Answer: A dataset is a collection of examples used for training, testing, or analyzing a model.
+
+Question: What is overfitting?
+Answer: Overfitting happens when a model memorizes training data too closely and performs poorly on new examples.
+
+Question: What is a token in language modeling?
+Answer: A token is a piece of text, such as a word, part of a word, or symbol, that a language model processes.
+
+Question: What is next-token prediction?
+Answer: Next-token prediction is the task of predicting the next token in a sequence of text.
+
+Question: What is fine-tuning?
+Answer: Fine-tuning is additional training that adapts a pretrained model to a specific task, style, or dataset.
+
+Question: Why does a language model repeat itself?
+Answer: A language model may repeat itself when its generation settings are too restrictive, its training data is repetitive, or it falls into a high-probability pattern.
+
+Question: What does temperature do in text generation?
+Answer: Temperature controls randomness during generation. Lower temperature makes output more predictable, while higher temperature makes it more varied.
+
+Question: What does top-k do in text generation?
+Answer: Top-k limits sampling to the k most likely next tokens, reducing unlikely choices while still allowing variety.
+
+Question: What is a checkpoint in machine learning?
+Answer: A checkpoint is a saved copy of a model's parameters, and sometimes optimizer state and training progress, that can be loaded later.
+
+Question: What is validation loss?
+Answer: Validation loss measures how well a model predicts data it was not directly trained on.
+
+Question: What is training loss?
+Answer: Training loss measures how well a model predicts examples from the training data.
+
+Question: What is the difference between training and inference?
+Answer: Training updates a model's parameters using data, while inference uses a trained model to produce outputs without updating its parameters.
+
+Question: What is a neural network?
+Answer: A neural network is a machine learning model made of connected layers that transform inputs into outputs.
+
+Question: What is a transformer model?
+Answer: A transformer model is a neural network architecture that uses attention to process relationships between tokens in a sequence.
+
+Question: What is attention in a transformer?
+Answer: Attention is a mechanism that helps a model decide which previous tokens are most relevant when processing the current token.
+
+Question: What is a parameter in a neural network?
+Answer: A parameter is a learned number inside a model that helps determine its output.
+
+Question: What is a prompt?
+Answer: A prompt is the text or input given to a model to guide what it generates next.
+
+Question: Why should training examples use a consistent format?
+Answer: Consistent formatting helps the model learn the pattern of the task, such as producing an answer after a question.
+
+Question: Why is clean data important for training?
+Answer: Clean data is important because models learn patterns from the examples they see, including mistakes, noise, and formatting problems.
+
+Question: What is a fact?
+Answer: A fact is a statement that can be checked and shown to be true or false.
+
+Question: What is an opinion?
+Answer: An opinion is a personal belief, judgment, or preference that may differ from person to person.
+
+Question: What is evidence?
+Answer: Evidence is information that supports or helps test a claim.
+
+Question: What is a hypothesis?
+Answer: A hypothesis is a testable explanation or prediction about something.
+
+Question: What is an experiment?
+Answer: An experiment is a planned test used to investigate a question or hypothesis.
+
+Question: What is the scientific method?
+Answer: The scientific method is a process for asking questions, forming hypotheses, testing them, analyzing results, and drawing conclusions.
+
+Question: Why do scientists repeat experiments?
+Answer: Scientists repeat experiments to check whether results are reliable and not caused by chance or error.
+
+Question: What is a conclusion?
+Answer: A conclusion is a judgment or explanation based on evidence and reasoning.
+
+Question: What is cause and effect?
+Answer: Cause and effect describes how one event or action leads to another result.
+
+Question: What is critical thinking?
+Answer: Critical thinking is the careful evaluation of information, evidence, and reasoning before forming a judgment.
+
+Question: Why is reading important?
+Answer: Reading is important because it helps people learn information, build vocabulary, understand ideas, and communicate better.
+
+Question: Why is sleep important?
+Answer: Sleep is important because it helps the body rest, repair, regulate hormones, and support memory and learning.
+
+Question: Why is exercise important?
+Answer: Exercise is important because it strengthens the heart, muscles, and bones and supports physical and mental health.
+
+Question: Why do humans need food?
+Answer: Humans need food because it provides energy, nutrients, and materials the body uses to grow, repair, and function.
+
+Question: Why do humans need water?
+Answer: Humans need water because it helps regulate temperature, transport nutrients, remove waste, and support chemical reactions in the body.
+
+Question: What is digestion?
+Answer: Digestion is the process of breaking food into smaller molecules that the body can absorb and use.
+
+Question: What does the heart do?
+Answer: The heart pumps blood through the body, delivering oxygen and nutrients and helping remove waste products.
+
+Question: What do lungs do?
+Answer: The lungs exchange gases, bringing oxygen into the blood and removing carbon dioxide from the body.
+
+Question: What does the brain do?
+Answer: The brain controls thoughts, movement, senses, memory, emotions, and many body functions.
+
+Question: What are muscles?
+Answer: Muscles are tissues that contract to help the body move, maintain posture, and produce heat.
+
+Question: What are bones?
+Answer: Bones are hard tissues that support the body, protect organs, help movement, and store minerals.
+
+Question: What is blood?
+Answer: Blood is a fluid tissue that carries oxygen, nutrients, hormones, immune cells, and waste products through the body.
+
+Question: What is the immune system?
+Answer: The immune system is the body's defense system against harmful germs and other foreign substances.
+
+Question: What is a vaccine?
+Answer: A vaccine trains the immune system to recognize and fight a specific disease-causing germ.
+
+Question: What is nutrition?
+Answer: Nutrition is the study and practice of getting the nutrients the body needs from food.
+
+Question: What is protein?
+Answer: Protein is a nutrient used to build and repair tissues and to make enzymes, hormones, and other important molecules.
+
+Question: What are carbohydrates?
+Answer: Carbohydrates are nutrients that the body often uses as a major source of energy.
+
+Question: What are fats?
+Answer: Fats are nutrients that store energy, support cell structure, help absorb some vitamins, and protect organs.
+
+Question: What are vitamins?
+Answer: Vitamins are nutrients the body needs in small amounts for growth, metabolism, and normal function.
+
+Question: What are minerals?
+Answer: Minerals are nutrients such as calcium, iron, and potassium that support many body functions.
+
+Question: What is recycling?
+Answer: Recycling is the process of collecting and processing materials so they can be used again instead of thrown away.
+
+Question: Why should we save energy?
+Answer: Saving energy reduces waste, lowers costs, and can reduce pollution from energy production.
+
+Question: Why should we protect habitats?
+Answer: Protecting habitats helps preserve the plants, animals, and ecosystems that depend on them.
+
+Question: What is pollution?
+Answer: Pollution is harmful material or energy released into the environment.
+
+Question: What is renewable energy?
+Answer: Renewable energy comes from sources that are naturally replaced, such as sunlight, wind, flowing water, and geothermal heat.
+
+Question: What is solar energy?
+Answer: Solar energy is energy from the Sun that can be used for heat, light, or electricity.
+
+Question: What is wind energy?
+Answer: Wind energy is energy from moving air that can be converted into electricity using wind turbines.
+
+Question: What is a natural resource?
+Answer: A natural resource is something from nature that people use, such as water, soil, minerals, forests, or sunlight.
+
+Question: What is conservation?
+Answer: Conservation is the careful protection and responsible use of natural resources.
+
+Question: Why is soil important?
+Answer: Soil is important because it supports plant growth, stores water and nutrients, and provides habitat for many organisms.
+
+Question: What is agriculture?
+Answer: Agriculture is the practice of growing crops and raising animals for food, fiber, and other products.
+
+Question: What is a seed?
+Answer: A seed is a plant structure that can grow into a new plant under the right conditions.
+
+Question: What does a root do?
+Answer: A root anchors a plant and absorbs water and minerals from the soil.
+
+Question: What does a stem do?
+Answer: A stem supports a plant and transports water, minerals, and sugars between roots and leaves.
+
+Question: What does a leaf do?
+Answer: A leaf helps a plant make food through photosynthesis.
