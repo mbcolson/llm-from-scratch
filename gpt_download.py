@@ -5,7 +5,6 @@
 # Modified for this project: portable URLs, atomic downloads, error handling
 # and explanatory documentation.
 
-
 """Download and read the original OpenAI GPT-2 TensorFlow checkpoints.
 
 This utility retrieves the files for a selected GPT-2 model size, using a
@@ -15,11 +14,9 @@ pretrained_gpt2.py module maps these arrays into the custom PyTorch model.
 """
 
 import os
-
 import requests
 import json
 import numpy as np
-
 
 def download_and_load_gpt2(model_size, models_dir):
     # Import TensorFlow only for checkpoint reading so other project workflows
