@@ -8,9 +8,7 @@ The model supplies logits; this module controls how the next token is selected.
 
 from typing import Optional
 import math
-
 import torch
-
 
 # Convert a prompt string into the batched tensor format expected by GPTModel.
 # This helper keeps tokenization and device placement consistent across scripts.
