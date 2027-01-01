@@ -7,10 +7,8 @@ architecture separate makes it easier to reuse from both `train.py` and
 """
 
 import math
-
 import torch
 import torch.nn as nn
-
 
 class LayerNorm(nn.Module):
     """Layer normalization with learnable scale and shift.
