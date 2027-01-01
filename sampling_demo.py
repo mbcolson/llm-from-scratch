@@ -9,7 +9,6 @@ without needing to load or train a language model.
 
 import torch
 
-
 # A tiny toy vocabulary so the sampling behavior is easy to inspect by eye.
 vocab = {
     "closer": 0,
@@ -31,7 +30,6 @@ inverse_vocab = {v: k for k, v in vocab.items()}
 next_token_logits = torch.tensor(
     [4.51, 0.89, -1.90, 6.75, 1.63, -1.62, -1.89, 6.28, 1.79]
 )
-
 
 # Convert logits into probabilities after applying a temperature value. This
 # demonstrates how temperature changes the sharpness of a sampling distribution.
@@ -112,7 +110,6 @@ def main() -> None:
     print("\nTop logits:", top_logits)
     print("Top positions:", top_pos)
     print("Top-k probabilities:", topk_probas)
-
 
 if __name__ == "__main__":
     main()
