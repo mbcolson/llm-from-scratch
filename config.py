@@ -9,7 +9,6 @@ hyperparameters used by the training entry point.
 
 from pathlib import Path
 
-
 # -----------------------------------------------------------------------------
 # Model configuration
 # -----------------------------------------------------------------------------
