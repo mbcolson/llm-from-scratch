@@ -7,17 +7,17 @@ An educational decoder-only Transformer implemented in PyTorch, designed to make
 ## Architecture
 
 ```mermaid
-flowchart TD
+graph TD
     A[Text] --> B[GPT-2 tokenizer]
     B --> C[Token IDs]
-    C --> D[Token + learned position embeddings]
-    D --> E[Decoder-only Transformer blocks]
-    E --> F[Final layer normalization]
-    F --> G[Vocabulary projection / logits]
-    G --> H[Training: next-token cross-entropy]
-    G --> I[Inference: choose next token]
-    H --> J[Backpropagation + AdamW]
-    I --> K[Append token and repeat]
+    C --> D[Embeddings]
+    D --> E[Transformer]
+    E --> F[Layer norm]
+    F --> G[Vocab logits]
+    G --> H[Training loss]
+    G --> I[Select token]
+    H --> J[Backpropagation]
+    I --> K[Append token]
     K --> C
 ```
 
