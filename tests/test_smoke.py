@@ -17,7 +17,6 @@ from generation import generate
 from model import GPTModel
 from train import calc_loss_batch
 
-
 class ModelSmokeTests(unittest.TestCase):
     # Create a fresh tiny model and input batch for every test to keep results
     # reproducible and independent.
